@@ -5,7 +5,7 @@ import { SITE_NAME, SITE_URL } from "@/lib/constants";
 export const revalidate = 43200;
 
 export const metadata: Metadata = {
-  title: `Disclaimer — ${SITE_NAME}`,
+  title: "Disclaimer",
   description: "Legal disclaimer for SnapMealsDaily",
   alternates: {
     canonical: `${SITE_URL}/disclaimer`,

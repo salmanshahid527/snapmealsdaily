@@ -1,8 +1,10 @@
+import { SITE_URL } from "@/lib/constants";
 import Link from "next/link";
 
 export const revalidate = 43200;
 
 export const metadata = {
+  alternates: { canonical: `${SITE_URL}/contact` },
   title: "Contact Us",
   description:
     "How to reach SnapMealsDaily by email: questions and recipe corrections, partnership inquiries, and privacy requests.",

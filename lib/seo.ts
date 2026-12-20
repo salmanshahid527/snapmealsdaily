@@ -48,7 +48,7 @@ export function buildPostMetadata(options: {
   const ogImage = buildOgImage(imageUrl);
 
   return {
-    title: `${title} | ${SITE_NAME}`,
+    title,
     description: description || SITE_NAME,
     openGraph: {
       type: "article",
@@ -94,7 +94,7 @@ export function buildCategoryMetadata(options: {
   const ogImage = buildOgImage(imageUrl);
 
   return {
-    title: `${title} | ${SITE_NAME}`,
+    title,
     description: description || `Explore ${title} recipes on ${SITE_NAME}`,
     openGraph: {
       type: "website",
