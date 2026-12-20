@@ -33,6 +33,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     };
   });
 
+  // Pages that exist in the app whether or not WordPress has a matching page.
+  const staticEntries: MetadataRoute.Sitemap = ["/about", "/contact", "/privacy", "/disclaimer"]
+    .filter((path) => !pageEntries.some((entry) => entry.url === `${SITE_URL}${path}`))
+    .map((path) => ({
+      url: `${SITE_URL}${path}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.5,
+    }));
+
   const categoryEntries: MetadataRoute.Sitemap = categories.map((cat) => ({
     url: `${SITE_URL}/category/${cat.slug}`,
     lastModified: now,
@@ -47,5 +56,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
-  return [...homepage, ...blogIndex, ...pageEntries, ...categoryEntries, ...postEntries];
+  return [...homepage, ...blogIndex, ...pageEntries, ...staticEntries, ...categoryEntries, ...postEntries];
 }

@@ -7,7 +7,7 @@ export const revalidate = 43200;
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: "Search Recipes — SnapMealsDaily",
+  title: "Search Recipes",
   description: "Search for your favorite recipes on SnapMealsDaily",
   alternates: { canonical: `${SITE_URL}/search` },
 };

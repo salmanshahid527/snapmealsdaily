@@ -1,8 +1,10 @@
+import { SITE_URL } from "@/lib/constants";
 import Link from "next/link";
 
 export const revalidate = 43200;
 
 export const metadata = {
+  alternates: { canonical: `${SITE_URL}/about` },
   title: "About Us",
   description:
     "SnapMealsDaily publishes recipe ideas and meal roundups for home cooks. Learn who we write for, how we edit, and the standards we hold ourselves to.",

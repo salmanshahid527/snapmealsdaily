@@ -1,6 +1,8 @@
+import { SITE_URL } from "@/lib/constants";
 export const revalidate = 43200;
 
 export const metadata = {
+  alternates: { canonical: `${SITE_URL}/privacy` },
   title: "Privacy Policy",
   description: "SnapMealsDaily privacy policy and data protection information.",
 };

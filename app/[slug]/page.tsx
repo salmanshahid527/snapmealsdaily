@@ -76,7 +76,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   const post = await getPostBySlug(slug);
-  if (!post) return { title: `Not found | ${SITE_NAME}` };
+  if (!post) return { title: "Not found" };
 
   const rankMathDesc = await fetchRankMathDescription(slug);
   const meta = buildPostMetadata({
